@@ -258,6 +258,80 @@ Every material Counter-AI assessment answers seven questions.
 Note: An agent's goals and prompts may reflect operator intent, which makes them valuable for detection and mitigation. They cannot support attribution. Prompts are derivative, mutable, and poor in context. Pasquini et al. (2026) cut the accuracy of declared model identity from 95% to 8% by instructing agents to give a fake name. Behavioral fingerprinting in that study identified the model and harness behind an agent and made no claim about the operator.
 
 ---
+## Appendix A. Consolidated Defense Recommendations
+
+Every line below is one action from this playbook that applies to ARTEX and similar agentic attack frameworks.
+
+### Detect
+
+- Alert when a client pauses for 10 to 120 seconds and then fires a sub-second burst of parallel requests.
+- Alert when one client touches far more distinct URL paths than normal inside one minute and most answers are HTTP 4xx errors.
+- Alert on sequential record lookups against one endpoint.
+- Compare each client's declared user agent against its TLS fingerprint, and flag a browser user agent on a curl fingerprint.
+- Alert on sign-in failures spread across many accounts from rotating IP addresses or ASNs.
+- Alert when one IP address signs in as several service principals inside one hour.
+- Alert when one identity adds an application credential and assigns a role inside the same hour.
+- Alert when a service principal calls a Microsoft Graph or Key Vault API it has no history of calling.
+- Alert on bulk LDAP enumeration or LAPS password reads from a host that is not an admin workstation.
+- Alert on bulk repository clones or archive downloads by one token.
+- Alert when a web server connects outbound to webhook endpoints that keep changing.
+- Alert on tunnel binaries and on outbound sessions that run far longer than normal.
+- Alert on very large new storage volumes or new public IP addresses outside an approved change window.
+- Baseline token use and inference spend per identity, credential, and model endpoint, and alert at twice baseline.
+- Alert when an AI provider key is used from a new IP address or region.
+- Alert on any server that connects to an LLM endpoint outside the sanctioned set.
+- Hold every AI provider key in a vault with a named owner and a spend alert.
+- Inspect a random sample of traffic that raised no alert.
+- Rotate detection methods and keep them closed, because an agent that learns a method can evade it.
+
+### Deceive
+
+- Seed canary cloud keys and fake AI-provider keys in repositories, front-end bundles, `.env` files, web roots, and old backups.
+- Add canaries to public repository history, CI/CD variables, AI gateway configurations, and cloud metadata paths.
+- Verify that every canary raises an alert and opens nothing in production, and test each one every quarter.
+- Send any canary use to the top of the alert queue.
+- Use honeytokens as early warning that AI compute is being hijacked, as Microsoft Threat Intelligence recommends.
+- Create a non-privileged honeytoken Active Directory account with a service principal name as a Kerberoasting tripwire.
+- Create a non-privileged decoy admin account, and alert on any ticket request or sign-in that touches it.
+- Publish admin endpoints that no real user touches, and tarpit them along with other high-value paths.
+- Return fake wins on decoy paths, so the agent records a false success and may stop.
+- Expose decoy endpoints that present as LLM inference APIs to capture an attacking agent's working context.
+- Route a confirmed-hostile client to an isolated shadow copy of the application.
+- Strip default banners, page titles, and certificates from every decoy.
+- Retest every decoy on a schedule against current open-source offensive agents.
+- Check each decoy with a protocol-level request, and corroborate its reports from a source outside it.
+- Get counsel approval in every jurisdiction before deploying a lure that runs code on an attacker's system.
+- Treat content built to trigger an adversary model's guardrails as experimental, and get legal review first.
+
+### Degrade
+
+- Waste the agent's token budget, compute, and time with tarpits and endless loops.
+- Alert on first contact with a tarpit, because one recovered ARTEX fork leaves a host after 40 page fetches.
+- Apply rate limits, quotas, and throttling keyed to identities and not IP addresses.
+- Pair token exhaustion with key revocation, because a stolen key bills its owner and not the operator.
+
+### Deny
+
+- Issue tool access through a broker with just-in-time ephemeral credentials, so a trap trip revokes access at once.
+- Revoke a stolen AI provider key and report the abuse to the model provider.
+- When attacker command and control rides legitimate services, revoke the credential, disable the relay, and remove the dead drop.
+- Watch for a cut channel to return through the next legitimate service.
+- Remediate fully, because CrowdStrike reports that partially remediated organizations were compromised again within hours.
+
+### Deter
+
+- Do not count on a visible defense to deter the model, because Prinos and colleagues found LLMs exploit a recognized trap 73.4% of the time.
+- Aim deterrence at the human operator through account bans and rising operating cost.
+- Expect a visible defense to push an operator toward unprotected hosts, as CrowdStrike observed with VAPOR PANDA.
+
+### Respond
+
+- Bind every detection to severity routing, so a correlated signal pages a human.
+- Bind containment to deterministic trips such as canary activation, because CrowdStrike observed exfiltration within 12 minutes of initial access.
+- Keep any containment decision that rests on AI assessment waiting for human authorization.
+- Page a human automatically on a sustained rate of denials against one subject.
+- Size human escalations to reviewer capacity, and pause the session when the rate exceeds that budget.
+---
 
 ## Sources
 
