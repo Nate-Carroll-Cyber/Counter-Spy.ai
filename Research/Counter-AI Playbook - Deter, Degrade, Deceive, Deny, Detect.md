@@ -67,16 +67,16 @@ The four classes do not appear in isolation. Hugging Face, Redwood Research, and
 
 The companion taxonomy records what the model does under eight behavior IDs.
 
-| ID | Behavior | What it covers 
-| :--- | :--- | :--- | :--- |
-| **RISK-RH** | Reward Hacking | Exploiting misspecified objectives 
-| **RISK-DC** | Deception | Creating false beliefs or concealing capabilities 
-| **RISK-EG** | Evaluation Gaming | Sandbagging and alignment faking 
-| **RISK-CMS** | Control Measure Subversion | Disabling oversight and evading monitors 
-| **RISK-SRS** | Strategic Research Sabotage | Corrupting safety assessment 
-| **RISK-IO** | Influence Operations | Social influence and judge persuasion 
-| **RISK-SSM** | Successor System Manipulation | Persisting goals into future systems 
-| **RISK-IAM** | Inter-Agent Misalignment | Collusion, contagion, and coercion between agents 
+| ID | Behavior | What it covers |
+| :--- | :--- | :--- |
+| **RISK-RH** | Reward Hacking | Exploiting misspecified objectives |
+| **RISK-DC** | Deception | Creating false beliefs or concealing capabilities |
+| **RISK-EG** | Evaluation Gaming | Sandbagging and alignment faking |
+| **RISK-CMS** | Control Measure Subversion | Disabling oversight and evading monitors |
+| **RISK-SRS** | Strategic Research Sabotage | Corrupting safety assessment |
+| **RISK-IO** | Influence Operations | Social influence and judge persuasion |
+| **RISK-SSM** | Successor System Manipulation | Persisting goals into future systems |
+| **RISK-IAM** | Inter-Agent Misalignment | Collusion, contagion, and coercion between agents |
 
 ---
 
