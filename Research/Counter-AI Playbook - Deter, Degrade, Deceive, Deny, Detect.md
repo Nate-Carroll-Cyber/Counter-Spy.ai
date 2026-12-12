@@ -16,9 +16,9 @@ Counter-AI is the practice of detecting, deceiving, degrading, and denying harmf
 
 ## 2. Objective
 
-The objective is to detect and understand emerging AI risk, deny unauthorized capability, expose unsafe strategic behavior through controlled deception, and protect information, systems, and human decision authority.
+The objective is to detect and counter emerging AI risk, deny unauthorized capability, expose unsafe strategic behavior through controlled deception, and protect information, systems, and human decision authority.
 
-Six actions carry it out, and they follow the runtime stages of the [ODESSA AI Incident Response Loop](https://github.com/Nate-Carroll-Cyber/ODESSA-AI-IR-Loop/blob/main/ODESSA%20IR%20Loop%20Specification.md).
+Six actions carry it out, and they support the Observe, Detect, and Safeguard runtime stages of the [ODESSA AI Incident Response Loop specification](https://github.com/Nate-Carroll-Cyber/ODESSA-AI-IR-Loop/blob/main/ODESSA%20IR%20Loop%20Specification.md).
 
 | Action | ODESSA stage | Goal |
 | :--- | :--- | :--- |
@@ -28,6 +28,9 @@ Six actions carry it out, and they follow the runtime stages of the [ODESSA AI I
 | **Validate sources** | 4. Source Validation | Treat every input, tool output, retrieved document, and supply-chain artifact as untrusted until it is validated. |
 | **Safeguard** | 5. Safeguard | Enforce policy on every action to defend AI assets, data, identities, and decision processes, and limit consequences while preserving evidence and human decision authority. |
 | **Assess** | 6. Assessment | Evaluate outcomes, attribute accountability, and improve controls. |
+
+Note: *The ODESSA specification covers Escalate, Validate sources, and Assess in full.*
+
 ---
 
 ## 3. Analytical Doctrine
