@@ -16,18 +16,18 @@ Counter-AI is the practice of detecting, deceiving, degrading, and denying harmf
 
 ## 2. Objective
 
-The objective is to detect and understand emerging AI risk, deny unauthorized capability, expose unsafe strategic behavior through controlled deception, protect information, systems, and human decision authority.
+The objective is to detect and understand emerging AI risk, deny unauthorized capability, expose unsafe strategic behavior through controlled deception, and protect information, systems, and human decision authority.
 
-Five actions carry it out.
+Six actions carry it out, and they follow the runtime stages of the [ODESSA AI Incident Response Loop](https://github.com/Nate-Carroll-Cyber/ODESSA-AI-IR-Loop/blob/main/ODESSA%20IR%20Loop%20Specification.md).
 
-| Action | Goal |
-| :--- | :--- |
-| **Observe** | Establish what AI principals, models, tools, data, permissions, and dependencies exist. |
-| **Detect** | Recognize deviations from authorized behavior and strategic-risk indicators. |
-| **Assess** | Determine what is observed, what is inferred, what alternatives remain, and what evidence is missing. |
-| **Contain** | Limit consequences while preserving evidence and human decision authority. |
-| **Safeguard** | Defend AI assets, data, identities, supply chains, operators, and decision processes. |
-
+| Action | ODESSA stage | Goal |
+| :--- | :--- | :--- |
+| **Observe** | 1. Observation | Establish what AI principals, models, tools, data, permissions, and dependencies exist, and record what each one does without inferring intent. |
+| **Detect** | 2. Detection | Recognize deviations from authorized behavior and strategic-risk indicators. |
+| **Escalate** | 3. Escalation | Determine what is observed, what is inferred, what alternatives remain, and what evidence is missing, then assign a risk level and set the agent's autonomy to match. |
+| **Validate sources** | 4. Source Validation | Treat every input, tool output, retrieved document, and supply-chain artifact as untrusted until it is validated. |
+| **Safeguard** | 5. Safeguard | Enforce policy on every action to defend AI assets, data, identities, and decision processes, and limit consequences while preserving evidence and human decision authority. |
+| **Assess** | 6. Assessment | Evaluate outcomes, attribute accountability, and improve controls. |
 ---
 
 ## 3. Analytical Doctrine
