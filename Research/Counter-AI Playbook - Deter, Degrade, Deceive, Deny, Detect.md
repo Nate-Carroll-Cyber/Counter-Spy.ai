@@ -3,7 +3,7 @@
 This playbook sets out what a defender can do against harmful AI agents and AI-enabled activity. It draws on counterintelligence practice, cyber deception research, insider-threat concepts, and published incident reports.
 
 <p align="center">
-<img width="550" height="350" alt="Gemini_Generated_Image_4rrym14rrym14rry" src="https://github.com/user-attachments/assets/52a55969-2a19-4f28-91d3-cca1f573ae2e" />
+<img width="2814" height="1536" alt="646928547-52a55969-2a19-4f28-91d3-cca1f573ae2e" src="https://github.com/user-attachments/assets/3213fe5f-83e2-4a92-b4fb-bc402fc2e1d3" />
 </p>
 
 ---
